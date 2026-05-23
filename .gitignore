@@ -1,0 +1,14 @@
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Word 临时文件
+~$*.docx
+
+# 系统文件
+Thumbs.db
+desktop.ini

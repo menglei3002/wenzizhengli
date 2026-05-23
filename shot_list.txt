@@ -1,0 +1,49 @@
+《推开世界的门》AI视频分镜表 (修订版 - 双女主)
+===================================
+风格: 日系低饱和胶片，缓慢运镜，温暖克制
+平台: Kling AI (66积分/天) / Vidu (7天无限试用)
+角色: 知性御姐 (成年后) + 曾经的自己 (也是成年御姐的镜像)
+
+---- 回忆线 (镜像自我) ----
+
+【镜头1】推开世界的门
+Prompt: A beautiful mature woman with intellectual elegance slowly pushes open an old wooden door, warm morning light spills through the crack, dust particles floating in the air, low saturation, soft warm tones, fixed camera, Japanese film aesthetic, 35mm film grain, 5 seconds, 720p
+
+【镜头2】雨中回眸
+Prompt: A graceful woman in her 30s standing in gentle rain, looking up at the grey sky, rain droplets on her face, wet hair, puddles reflecting overcast light, slow motion, subtle handheld breathing camera, nostalgic film grain, Japanese indie film aesthetic, low saturation
+
+【镜头3】窗外的世界
+Prompt: A beautiful elegant woman looking out a rain-streaked window, profile view, soft grey-blue natural light on her face, quiet contemplation, static shot, shallow depth of field, low saturation, film texture, warm mood
+
+【镜头4】晨光中的沉思
+Prompt: Morning sunlight streaming through sheer curtains into a simple apartment, an elegant woman reaching her hand toward the light beam, dust motes dancing in the air, warm beige highlights, slow push-in camera, Japanese film aesthetic, contemplative mood
+
+---- 当下线 (成年杨乃文) ----
+
+【镜头5】晨光窗台
+Prompt: A woman in her 30s standing by a window at sunrise, soft golden light on her face, holding a cup of water, quiet and contemplative, low saturation, warm tones, still camera, Japanese cinematic style, film grain
+
+【镜头6】深夜客厅
+Prompt: A woman sitting alone on a sofa in a dim living room at night, only a small lamp glowing warmly, shadows with slight blue-grey tint, she looks at the window thoughtfully, static shot, 5 seconds, film aesthetic
+
+【镜头7】落雨屋檐
+Prompt: A woman standing under the eaves watching rain fall, grey overcast light, atmospheric, slow push-in camera, her expression peaceful and nostalgic, low saturation, muted colors, Japanese film look
+
+【镜头8】日常细节 - 半杯水
+Prompt: Close-up of a half-full glass of water on a wooden table, morning light casting long shadows, dust floating, quiet domestic scene, shallow depth of field, warm tones, still camera, film texture
+
+---- 高潮: 时空对视 ----
+
+【镜头9】推开同一扇门
+Prompt: A mature elegant woman opening an old wooden door, warm light flooding in, dreamlike atmosphere, slow motion, the sense of past and present merging, low saturation, cinematic, film grain, emotional depth
+
+【镜头10】对视与和解
+Prompt: Two elegant women facing each other in a sunlit room, mirror-like composition, soft warm backlight, gentle knowing smiles, emotional reconciliation without words, subtle handheld breathing camera movement, Japanese film aesthetic, warm highlights, nostalgic atmosphere
+
+---- 结尾 ----
+
+【镜头11】并肩剪影
+Prompt: Two women sitting side by side on a windowsill, backlit by warm golden sunset, silhouette shot, sunlight pouring in, peaceful and warm atmosphere, static wide shot, low saturation, film grain, emotional closure
+
+===================================
+角色统一关键词 (每个镜头都加): elegant mature woman, intellectual beauty, low saturation, Japanese film aesthetic, warm tones, film grain
